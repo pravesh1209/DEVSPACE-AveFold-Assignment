@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1020">
+  <meta name="description" content="Pravesh Sharma — Python Developer and AI Application Developer. Explore my developer identity and technology stack.">
+  <title>DEVSPACE — Pravesh Sharma</title>
+  <script>
+    (() => {
+      let saved;
+      try { saved = localStorage.getItem('devspace-theme'); } catch {}
+      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark'
+        ? saved : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap shell">
+      <a class="brand" href="#home" aria-label="DEVSPACE home"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>DEVSPACE<span class="brand-dot">.</span></span></a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#home" class="active" aria-current="location">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#terminal">Terminal</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme"><span id="theme-icon" aria-hidden="true">☼</span></button>
+        <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span aria-hidden="true">☰</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> OPEN TO OPPORTUNITIES</div>
+          <h1 id="hero-title">Building Ideas.<br><span>Engineering Possibilities.</span></h1>
+          <p class="intro-name">Hi, I'm Pravesh Sharma.</p>
+          <p class="role">Python Developer &amp; AI Application Developer</p>
+          <p class="hero-description">A Computer Engineering student passionate about Python, artificial intelligence, and building practical software solutions.</p>
+          <div class="badges" aria-label="Technical skills"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span></div>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://github.com/pravesh1209" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://www.linkedin.com/in/pravesh-sharma-50b7003b9/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="identity-card" aria-label="Developer identity card">
+          <div class="card-top"><span><i class="tiny-square"></i> DEVELOPER ID</span><span class="card-index">DS / 001</span></div>
+          <div class="identity-art" aria-hidden="true"><img src="orb.svg" alt="" width="440" height="285"></div>
+          <div class="card-bottom"><div class="monogram">PS</div><div><strong>Pravesh Sharma</strong><small>Developer identity</small></div><span class="card-symbol" aria-hidden="true">⌘</span></div>
+        </aside>
+      </div>
+      <div class="shell hero-foot"><a href="#about" class="scroll-link"><span class="mouse" aria-hidden="true"></span> Scroll to explore</a><div class="local-clock"><span class="clock-dot"></span><span id="local-time">--:--:--</span><span class="clock-divider">/</span><span id="local-date">Local time</span></div></div>
+    </section>
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="section-label"><span>01</span> / ABOUT</div>
+        <div class="section-heading"><h2 id="about-title">Behind the Code</h2><p>Get to know the person behind DEVSPACE.</p></div>
+        <p class="about-text">I am a Computer Engineering student passionate about Python development, artificial intelligence and building practical software solutions. I enjoy solving problems, exploring emerging technologies and turning ideas into functional applications.</p>
+        <div class="info-grid">
+          <article class="info-card"><span class="tile-icon" aria-hidden="true">⌘</span><div><small>Focus</small><h3>Software Development</h3></div></article>
+          <article class="info-card"><span class="tile-icon violet" aria-hidden="true">✧</span><div><small>Interest</small><h3>Artificial Intelligence</h3></div></article>
+          <article class="info-card"><span class="tile-icon cyan" aria-hidden="true">◈</span><div><small>Approach</small><h3>Learning Through Building</h3></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="section alternate" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="section-label"><span>02</span> / SKILLS</div>
+        <div class="section-heading"><h2 id="skills-title">My Technology Stack</h2><p>Tools I use to turn ideas into software.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon python" aria-hidden="true">Py</div><small>Programming Language</small><h3>Python</h3><p>A versatile language for writing readable applications and solving problems.</p></article>
+          <article class="skill-card"><div class="skill-icon fastapi" aria-hidden="true">⚡</div><small>Backend Development</small><h3>FastAPI</h3><p>A Python framework for building and documenting web APIs.</p></article>
+          <article class="skill-card"><div class="skill-icon postgres" aria-hidden="true">Pg</div><small>Database Management</small><h3>PostgreSQL</h3><p>A relational database for storing and querying structured data.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="terminal" class="section" aria-labelledby="terminal-title">
+      <div class="shell">
+        <div class="section-label"><span>03</span> / TERMINAL</div>
+        <div class="section-heading"><h2 id="terminal-title">Developer Terminal</h2><p>Explore my profile through a working command line.</p></div>
+        <div class="terminal-window">
+          <div class="terminal-bar"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>pravesh@devspace:~</span><button id="clear-terminal" type="button">Clear</button></div>
+          <div class="terminal-body"><div id="terminal-output" role="log" aria-live="polite" aria-label="Terminal output"><p class="terminal-muted">DEVSPACE terminal. Type help or select a command below.</p></div>
+            <form id="terminal-form" autocomplete="off"><label for="terminal-input" class="prompt">❯</label><input id="terminal-input" aria-label="Terminal command" spellcheck="false" autocapitalize="off" placeholder="Enter a command"><button type="submit" class="enter-button">Run <span aria-hidden="true">↵</span></button></form>
+          </div>
+        </div>
+        <div class="command-buttons" aria-label="Predefined commands"><button type="button" data-command="whoami">$ whoami</button><button type="button" data-command="skills">$ skills</button><button type="button" data-command="status">$ status</button><button type="button" data-command="contact">$ contact</button><button type="button" data-command="help">$ help</button></div>
+      </div>
+    </section>
+    <section id="contact" class="section alternate" aria-labelledby="contact-title">
+      <div class="shell">
+        <div class="section-label"><span>04</span> / CONTACT</div>
+        <div class="contact-panel"><div><div class="eyebrow"><span class="pulse-dot"></span> OPEN TO OPPORTUNITIES</div><h2 id="contact-title">Let's Build Something Together.</h2><a class="email-link" href="mailto:sharmapravesh793@gmail.com">sharmapravesh793@gmail.com</a></div>
+          <div class="contact-actions"><button class="button primary" type="button" data-copy-email>Copy email</button><button class="button secondary" type="button" id="download-profile">Download profile ↓</button></div>
+        </div>
+        <div class="contact-links"><a href="https://github.com/pravesh1209" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/pravesh-sharma-50b7003b9/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>DEVSPACE<span class="brand-dot">.</span></span></a><p>© <span id="year"></span> Pravesh Sharma</p></div><a class="button secondary" href="#home">Back to top ↑</a></div></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
